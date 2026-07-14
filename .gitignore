@@ -1,0 +1,10 @@
+.DS_Store
+jobs/
+__pycache__/
+*.pyc
+report.json
+reward.txt
+ctrf.json
+*-run.txt
+*-evidence.txt
+bugged-*.txt
